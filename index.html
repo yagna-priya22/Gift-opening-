@@ -1,1 +1,72 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Special Surprise 🖤</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080808;
+  color: white;
+  font-family: Georgia, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+}
+.container { max-width: 500px; }
+h1 { font-size: 32px; color: #eee; }
+p { color: #aaa; line-height: 1.8; }
+.gift {
+  font-size: 95px;
+  margin: 30px 0;
+  animation: float 2s infinite ease-in-out;
+}
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+button {
+  background: white;
+  color: black;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+#message {
+  display: none;
+  margin-top: 30px;
+  border: 1px solid #555;
+  padding: 20px;
+  border-radius: 15px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <p>A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+  <h1>Something Special Awaits...</h1>
+  <div class="gift">🎁</div>
+  <p>There is a little surprise waiting for you.</p>
+  <button onclick="openGift()">Open Your Gift 🖤</button>
+  <div id="message">
+    <h2>Surprise! ✨</h2>
+    <p>You are someone truly special.<br>
+    Hope this little surprise brings a smile to your day.</p>
+    <p>With lots of good wishes 🖤</p>
+  </div>
+</div>
+<script>
+function openGift() {
+  document.getElementById("message").style.display = "block";
+}
+</script>
+</body>
+</html>
+
