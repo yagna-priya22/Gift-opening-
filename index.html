@@ -4,69 +4,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Special Surprise 🖤</title>
+<title>For Someone Special 🖤</title>
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  min-height: 100vh;
-  background: #080808;
-  color: white;
-  font-family: Georgia, serif;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 25px;
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ background:radial-gradient(circle,#252525,#050505 75%);
+ color:white;font-family:Georgia,serif;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:22px
 }
-.container { max-width: 500px; }
-h1 { font-size: 32px; color: #eee; }
-p { color: #aaa; line-height: 1.8; }
-.gift {
-  font-size: 95px;
-  margin: 30px 0;
-  animation: float 2s infinite ease-in-out;
+.card{max-width:430px;width:100%}
+.small{letter-spacing:4px;color:#aaa;font-size:11px}
+h1{font-size:34px;font-weight:normal}
+p{color:#bbb;line-height:1.8}
+.gift{font-size:100px;margin:35px 0;
+ animation:float 2s infinite ease-in-out}
+@keyframes float{
+ 50%{transform:translateY(-15px)}
 }
-@keyframes float {
-  50% { transform: translateY(-12px); }
+button{
+ background:#eee;color:#111;border:0;
+ padding:15px 30px;border-radius:30px;
+ font-size:15px;margin-top:15px
 }
-button {
-  background: white;
-  color: black;
-  border: none;
-  padding: 14px 28px;
-  border-radius: 30px;
-  font-size: 16px;
-  cursor: pointer;
+#letter{
+ display:none;margin-top:30px;
+ padding:25px;border:1px solid #777;
+ border-radius:15px;background:#111
 }
-#message {
-  display: none;
-  margin-top: 30px;
-  border: 1px solid #555;
-  padding: 20px;
-  border-radius: 15px;
-}
+#letter h2{color:#eee;font-weight:normal}
 </style>
 </head>
 <body>
-<div class="container">
-  <p>A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
-  <h1>Something Special Awaits...</h1>
-  <div class="gift">🎁</div>
-  <p>There is a little surprise waiting for you.</p>
-  <button onclick="openGift()">Open Your Gift 🖤</button>
-  <div id="message">
-    <h2>Surprise! ✨</h2>
-    <p>You are someone truly special.<br>
-    Hope this little surprise brings a smile to your day.</p>
-    <p>With lots of good wishes 🖤</p>
-  </div>
+<div class="card">
+<div class="small">A LITTLE SURPRISE</div>
+<h1>For Someone Special</h1>
+<p>Some surprises are made with love and care...</p>
+<div class="gift">🎁</div>
+<p>There's something waiting for you.</p>
+<button onclick="openGift()">Open Your Gift 🖤</button>
+<div id="letter">
+<h2>A Special Message ✨</h2>
+<p>You are truly a special person.</p>
+<p>May your days be filled with happiness, beautiful memories and endless smiles.</p>
+<p>With lots of good wishes. 🖤</p>
+</div>
 </div>
 <script>
-function openGift() {
-  document.getElementById("message").style.display = "block";
+function openGift(){
+ document.getElementById("letter").style.display="block";
 }
 </script>
 </body>
 </html>
-
